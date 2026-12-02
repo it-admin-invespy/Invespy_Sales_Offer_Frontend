@@ -55,7 +55,7 @@ jobs:
           ECR_REGISTRY: 703671911262.dkr.ecr.us-east-1.amazonaws.com
         run: |
           if [ "${{ steps.env.outputs.target }}" = "production" ]; then
-            BUILD_ARG="--build-arg NEXT_PUBLIC_BASE_URL=${{ secrets.NEXT_PUBLIC_BASE_URL }}"
+            BUILD_ARG="--build-arg NEXT_PUBLIC_BASE_URL=https://sales-api.invespy.io"
           else
             BUILD_ARG="--build-arg NEXT_PUBLIC_BASE_URL=https://staging.sales-api.invespy.com"
           fi
